@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Удаление аккаунта — Qari</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f9f9f7;
+      color: #1a1a1a;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    .logo-icon {
+      width: 48px; height: 48px;
+      background: linear-gradient(135deg, #1B5E3B, #2E7D56);
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px;
+    }
+    .logo-name { font-size: 22px; font-weight: 800; color: #1B5E3B; }
+    h1 { font-size: 26px; font-weight: 800; margin-bottom: 8px; }
+    .sub { font-size: 14px; color: #777; margin-bottom: 36px; }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      border: 1px solid #e0e0e0;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    .card h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #1B5E3B;
+      margin-bottom: 14px;
+    }
+    p { font-size: 15px; margin-bottom: 10px; }
+    ul { margin: 8px 0 4px 20px; }
+    li { font-size: 15px; margin-bottom: 6px; }
+    .step {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      margin-bottom: 16px;
+    }
+    .step-num {
+      min-width: 32px; height: 32px;
+      background: #1B5E3B;
+      color: #fff;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 14px;
+    }
+    .step-text { font-size: 15px; padding-top: 4px; }
+    .email-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #1B5E3B, #2E7D56);
+      color: #fff;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      margin-top: 8px;
+    }
+    .warn {
+      background: #fff8e1;
+      border-left: 4px solid #f9a825;
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      font-size: 14px;
+      margin-top: 8px;
+    }
+    footer {
+      margin-top: 48px;
+      font-size: 12px;
+      color: #999;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="logo">
+      <div class="logo-icon">📖</div>
+      <div class="logo-name">Qari</div>
+    </div>
+
+    <h1>Удаление аккаунта</h1>
+    <div class="sub">Приложение Qari · Разработчик: dudi.kz</div>
+
+    <div class="card">
+      <h2>Как запросить удаление аккаунта</h2>
+
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-text">
+          Отправьте письмо на адрес разработчика с темой
+          <strong>«Удаление аккаунта Qari»</strong>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-text">
+          Укажите в письме адрес электронной почты, привязанный
+          к вашему аккаунту Google в приложении
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-text">
+          Мы удалим ваш аккаунт и все данные в течение
+          <strong>30 дней</strong>
+        </div>
+      </div>
+
+      <a class="email-btn" href="mailto:dumansaduakasov@gmail.com?subject=Удаление аккаунта Qari">
+        ✉️ Написать запрос на удаление
+      </a>
+    </div>
+
+    <div class="card">
+      <h2>Какие данные будут удалены</h2>
+      <ul>
+        <li>Аккаунт и профиль пользователя</li>
+        <li>Прогресс чтения и история заучивания аятов</li>
+        <li>Цели и настройки</li>
+        <li>Данные о друзьях и группах</li>
+        <li>Токен уведомлений</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Что будет сохранено</h2>
+      <p>После удаления аккаунта никакие персональные данные не сохраняются.</p>
+      <div class="warn">
+        ⚠️ Удаление аккаунта необратимо. Восстановить прогресс после удаления невозможно.
+      </div>
+    </div>
+
+    <footer>© 2026 Qari · dudi.kz</footer>
+
+  </div>
+</body>
+</html>
