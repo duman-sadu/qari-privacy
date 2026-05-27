@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Политика конфиденциальности — Qari</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f9f9f7;
+      color: #1a1a1a;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    .logo-icon {
+      width: 48px; height: 48px;
+      background: linear-gradient(135deg, #1B5E3B, #2E7D56);
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px;
+    }
+    .logo-name {
+      font-size: 22px;
+      font-weight: 800;
+      color: #1B5E3B;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #1a1a1a;
+      margin-bottom: 8px;
+    }
+    .updated {
+      font-size: 13px;
+      color: #777;
+      margin-bottom: 36px;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1B5E3B;
+      margin: 36px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #e8f0ec;
+    }
+    p { margin-bottom: 12px; font-size: 15px; }
+    ul { margin: 8px 0 12px 20px; }
+    li { margin-bottom: 6px; font-size: 15px; }
+    .highlight {
+      background: #f0f7f3;
+      border-left: 4px solid #2E7D56;
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    .contact {
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 16px;
+    }
+    .contact a { color: #1B5E3B; text-decoration: none; font-weight: 600; }
+    footer {
+      margin-top: 60px;
+      padding-top: 20px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 12px;
+      color: #999;
+      text-align: center;
+    }
+    @media (max-width: 480px) {
+      h1 { font-size: 22px; }
+      .container { padding: 32px 16px 60px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="logo">
+      <div class="logo-icon">📖</div>
+      <div class="logo-name">Qari</div>
+    </div>
+
+    <h1>Политика конфиденциальности</h1>
+    <div class="updated">Дата последнего обновления: 27 мая 2026 г.</div>
+
+    <div class="highlight">
+      Приложение Qari создано для изучения и чтения Корана. Мы уважаем вашу
+      конфиденциальность и собираем только те данные, которые необходимы для
+      работы приложения.
+    </div>
+
+    <h2>1. О приложении</h2>
+    <p>
+      Qari — мобильное приложение для Android, помогающее пользователям читать,
+      слушать и запоминать аяты Корана. Разработчик: <strong>dudi.kz</strong>.
+      Приложение доступно в Samsung Galaxy Store.
+    </p>
+
+    <h2>2. Какие данные мы собираем</h2>
+
+    <p><strong>2.1. Данные аккаунта</strong></p>
+    <p>
+      При входе через Google (Firebase Authentication) мы получаем от Google:
+    </p>
+    <ul>
+      <li>Адрес электронной почты</li>
+      <li>Имя и фамилию (отображаемое имя)</li>
+      <li>Фотографию профиля (если установлена в Google аккаунте)</li>
+      <li>Уникальный идентификатор пользователя (UID)</li>
+    </ul>
+
+    <p><strong>2.2. Данные об успеваемости</strong></p>
+    <p>Для сохранения прогресса чтения мы храним на наших серверах:</p>
+    <ul>
+      <li>Текущую позицию в Коране (сура, аят)</li>
+      <li>Историю изученных аятов и прочитанных страниц</li>
+      <li>Серию дней (streak) и дату последнего занятия</li>
+      <li>Выбранный режим обучения и цели</li>
+      <li>Очки опыта (XP)</li>
+    </ul>
+
+    <p><strong>2.3. Социальные функции</strong></p>
+    <p>
+      Если вы используете функции «Друзья» или «Группы», мы храним:
+    </p>
+    <ul>
+      <li>Список ваших друзей (по их UID)</li>
+      <li>Информацию о группах, в которых вы состоите</li>
+      <li>Статистику для отображения в группах (прогресс, XP)</li>
+    </ul>
+
+    <p><strong>2.4. Данные устройства</strong></p>
+    <ul>
+      <li>Токен уведомлений — для отправки напоминаний о занятиях</li>
+      <li>Локальные настройки приложения (тема, язык) — хранятся только на устройстве</li>
+    </ul>
+
+    <h2>3. Какие данные мы НЕ собираем</h2>
+    <ul>
+      <li>Геолокация — приложение не запрашивает и не использует местоположение</li>
+      <li>Контакты — список контактов устройства не используется</li>
+      <li>Финансовые данные — оплата обрабатывается Samsung Galaxy Store, мы не получаем данные карт</li>
+      <li>Голосовые записи — речь обрабатывается локально на устройстве, не передаётся на сервер</li>
+    </ul>
+
+    <h2>4. Разрешения приложения</h2>
+    <ul>
+      <li>
+        <strong>Интернет</strong> — для синхронизации прогресса и воспроизведения аудио
+      </li>
+      <li>
+        <strong>Микрофон</strong> — только для функции распознавания речи при
+        проверке произношения аятов. Запись не сохраняется и не передаётся
+      </li>
+      <li>
+        <strong>Камера</strong> — только для сканирования QR-кода при добавлении
+        друзей. Фото не сохраняются
+      </li>
+      <li>
+        <strong>Уведомления</strong> — для напоминаний о ежедневных занятиях
+        (можно отключить в настройках устройства)
+      </li>
+      <li>
+        <strong>Работа в фоне / игнорирование батареи</strong> — чтобы
+        напоминания срабатывали вовремя
+      </li>
+    </ul>
+
+    <h2>5. Сторонние сервисы</h2>
+    <p>Приложение использует следующие сторонние сервисы, имеющие собственные политики конфиденциальности:</p>
+    <ul>
+      <li>
+        <strong>Firebase Authentication / Google Sign-In</strong> (Google LLC) —
+        для входа в аккаунт.
+        <a href="https://policies.google.com/privacy" target="_blank">Политика Google</a>
+      </li>
+      <li>
+        <strong>Firebase Cloud Firestore</strong> (Google LLC) — хранение данных
+        пользователей
+      </li>
+      <li>
+        <strong>Samsung Galaxy Store / Samsung IAP</strong> (Samsung Electronics) —
+        обработка добровольных пожертвований в поддержку приложения.
+        <a href="https://www.samsung.com/global/galaxy/apps/galaxy-store/privacy/" target="_blank">Политика Samsung</a>
+      </li>
+    </ul>
+
+    <h2>6. Хранение и защита данных</h2>
+    <p>
+      Данные пользователей хранятся на защищённых серверах с использованием
+      HTTPS-шифрования при передаче. Доступ к базе данных ограничен и защищён.
+    </p>
+    <p>
+      Данные хранятся до тех пор, пока вы используете приложение или пока не
+      запросите их удаление.
+    </p>
+
+    <h2>7. Удаление данных</h2>
+    <p>
+      Вы можете запросить полное удаление вашего аккаунта и всех связанных
+      данных, написав нам на электронную почту. Данные будут удалены в течение
+      30 дней с момента получения запроса.
+    </p>
+
+    <h2>8. Дети</h2>
+    <p>
+      Приложение предназначено для пользователей всех возрастов (рейтинг 4+).
+      Мы не собираем намеренно персональные данные детей до 13 лет без согласия
+      родителей. Если вы считаете, что ваш ребёнок предоставил нам данные без
+      вашего ведома, пожалуйста, свяжитесь с нами.
+    </p>
+
+    <h2>9. Изменения в политике</h2>
+    <p>
+      Мы можем обновлять эту политику конфиденциальности. При существенных
+      изменениях мы уведомим пользователей через приложение или по электронной
+      почте. Актуальная версия всегда доступна по этому адресу.
+    </p>
+
+    <h2>10. Контактная информация</h2>
+    <p>По вопросам конфиденциальности и удаления данных:</p>
+    <div class="contact">
+      <strong>Разработчик:</strong> dudi.kz<br />
+      <strong>Email:</strong> <a href="mailto:dumansaduakasov@gmail.com">dumansaduakasov@gmail.com</a>
+    </div>
+
+    <footer>
+      © 2026 Qari · dudi.kz · Все права защищены
+    </footer>
+
+  </div>
+</body>
+</html>
